@@ -1,3 +1,7 @@
+* FictionFriction-1.0.0
+
+This is at least a functional release after testing what was missing in Pre002 I took the time to fix and add what was missing. Also was able to successfully update to the latest forge version. 
+
 * Pre002
 
 This a bit more polished and ready for public testing.
