@@ -10,6 +10,11 @@ https://www.youtube.com/watch?v=C8mDcyCBYqE
 ##### Applied Energistics 2 (1.18) Autocrafting - Basic Setup (Tutorial) 
 https://www.youtube.com/watch?v=FyrrBUoydXA
 
+# ExtremeReactors
+
+##### Extreme Reactors 1.18.2 Tutorial: How To build a reactor + some early game examples (Still Valid in 1.19.2)
+https://youtu.be/uStqmxjFWOE
+
 # Minecolonies
 
 ![](https://minecolonies.com/img/minecolonies_logo_medium.png)
