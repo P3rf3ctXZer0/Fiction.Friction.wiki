@@ -17,6 +17,16 @@ https://www.youtube.com/watch?v=FyrrBUoydXA
 
 ![](https://minecolonies.com/img/minecolonies_logo_medium.png)
 
+# Mystical Agriculture
+
+##### Complete Guide to Mystical Agriculture (Minecraft 1.16 Mod Guide) (Still relevant for 1.19.2)
+https://youtu.be/80PiPBaPKlY
+
+##### All The Mods 8 - Mystical Agriculture - Awakening Altar doesn't work?
+https://youtu.be/YvF7gPEt7Ts
+
+![](https://static.wikia.nocookie.net/ftb_gamepedia/images/f/f6/Modicon_Mystical_Agriculture.jpg/revision/latest?cb=20171226123703)
+
 # Planttech 2
 ##### Minecraft 1.14.4 mods guide Planttech 2 Basics (Still valid in 1.19.2)
 https://www.youtube.com/watch?v=PUNgCmbVv5M
