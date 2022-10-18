@@ -12,6 +12,8 @@ https://www.youtube.com/watch?v=FyrrBUoydXA
 
 # ExtremeReactors
 
+https://zerono.it/curse/er_header.png
+
 ##### Extreme Reactors 1.18.2 Tutorial: How To build a reactor + some early game examples (Still Valid in 1.19.2)
 https://youtu.be/uStqmxjFWOE
 
