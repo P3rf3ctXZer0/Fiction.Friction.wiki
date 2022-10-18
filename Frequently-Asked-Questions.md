@@ -1,4 +1,4 @@
-# Applied Energetics
+# Applied Energistics
 
 
 #### Videos
