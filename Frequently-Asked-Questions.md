@@ -43,6 +43,31 @@ https://www.youtube.com/watch?v=PUNgCmbVv5M
 
 ![](https://pokecube.readthedocs.io/en/latest/_images/pokecube-banner.png)
 
+# RFTools and More
+
+##### Mod Spotlight RFTools Pt1 (Still valid for 1.19.2)
+https://www.youtube.com/watch?v=mb-2OEt03fE
+
+##### Mod Spotlight RFTools Pt2 (Still valid for 1.19.2)
+https://www.youtube.com/watch?v=SGSGou1NHFE
+
+##### Mod Spotlight RFTools Pt3 (Still valid for 1.19.2)
+https://www.youtube.com/watch?v=Joxdfl39kRI
+
+##### Mod Spotlight RFTools Pt4 (Still valid for 1.19.2)
+https://www.youtube.com/watch?v=-tuy2eeE8rM
+
+##### Mod Spotlight RFTools Pt5 (Still valid for 1.19.2)
+https://youtu.be/8kd4uuukzkA
+
+##### Mod Spotlight RFTools Dimensions Pt1 (Still valid for 1.19.2)
+https://youtu.be/SpP9IwqeDv0
+
+##### Mod Spotlight RFTools Dimensions Pt2 (Still valid for 1.19.2)
+https://www.youtube.com/watch?v=h53ADXTuNwM
+
+![](https://media.forgecdn.net/avatars/22/510/635743559787349935.png)
+
 # Tesseract
 
 #### Questions
