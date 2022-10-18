@@ -1,3 +1,15 @@
+# Minecolonies
+
+#### Everything you could ever ask about Minecolonies is here. https://wiki.minecolonies.ldtteam.com/
+
+![](https://minecolonies.com/img/minecolonies_logo_medium.png)
+
+# Pokécube
+
+#### Everything you could ever ask about Pokécube is here. https://pokecube.readthedocs.io/en/latest/
+
+![](https://pokecube.readthedocs.io/en/latest/_images/pokecube-banner.png)
+
 # Tesseract
 
 #### Questions
@@ -5,11 +17,3 @@
 Q: Why doesn't the Tesseract do anything?
 
 A: ![info](https://i.imgur.com/jTTwWsv.gif)
-
-# Pokécube
-
-#### Everything you could ever ask about Pokécube is here.
-
-![](https://pokecube.readthedocs.io/en/latest/_images/pokecube-banner.png)
-
-https://pokecube.readthedocs.io/en/latest/
