@@ -1,5 +1,7 @@
 # Applied Energistics
 
+![](https://i.imgur.com/rPo10J6.png)
+
 #### Videos
 
 ##### Applied Energistics 2 1.19 Update - Getting Certus Quartz - AE2 Basics 
@@ -8,16 +10,16 @@ https://www.youtube.com/watch?v=C8mDcyCBYqE
 ##### Applied Energistics 2 (1.18) Autocrafting - Basic Setup (Tutorial) 
 https://www.youtube.com/watch?v=FyrrBUoydXA
 
-![](https://i.imgur.com/rPo10J6.png)
-
 # Minecolonies
+
+![](https://minecolonies.com/img/minecolonies_logo_medium.png)
 
 #### Everything you could ever ask about Minecolonies is here.
 ## https://wiki.minecolonies.ldtteam.com/
 
-![](https://minecolonies.com/img/minecolonies_logo_medium.png)
-
 # Mystical Agriculture
+
+![](https://static.wikia.nocookie.net/ftb_gamepedia/images/f/f6/Modicon_Mystical_Agriculture.jpg/revision/latest?cb=20171226123703)
 
 ## https://blakesmods.com/docs/mysticalagriculture
 
@@ -27,23 +29,24 @@ https://youtu.be/80PiPBaPKlY
 ##### All The Mods 8 - Mystical Agriculture - Awakening Altar doesn't work?
 https://youtu.be/YvF7gPEt7Ts
 
-![](https://static.wikia.nocookie.net/ftb_gamepedia/images/f/f6/Modicon_Mystical_Agriculture.jpg/revision/latest?cb=20171226123703)
-
 # Planttech 2
-##### Minecraft 1.14.4 mods guide Planttech 2 Basics (Still valid in 1.19.2)
-https://www.youtube.com/watch?v=PUNgCmbVv5M
 
 ![](https://i.imgur.com/3VmHwQI.png)
 
+##### Minecraft 1.14.4 mods guide Planttech 2 Basics (Still valid in 1.19.2)
+https://www.youtube.com/watch?v=PUNgCmbVv5M
+
 # Pokécube
+
+![](https://pokecube.readthedocs.io/en/latest/_images/pokecube-banner.png)
 
 #### Everything you could ever ask about Pokécube is here. 
 
 ## https://pokecube.readthedocs.io/en/latest/
 
-![](https://pokecube.readthedocs.io/en/latest/_images/pokecube-banner.png)
-
 # RFTools and More
+
+![](https://media.forgecdn.net/avatars/22/510/635743559787349935.png)
 
 ##### Mod Spotlight RFTools Pt1 (Still valid for 1.19.2)
 https://www.youtube.com/watch?v=mb-2OEt03fE
@@ -66,9 +69,9 @@ https://youtu.be/SpP9IwqeDv0
 ##### Mod Spotlight RFTools Dimensions Pt2 (Still valid for 1.19.2)
 https://www.youtube.com/watch?v=h53ADXTuNwM
 
-![](https://media.forgecdn.net/avatars/22/510/635743559787349935.png)
-
 # Tesseract
+
+![](https://imgur.com/SSzxBGy.png)
 
 #### Questions
 
