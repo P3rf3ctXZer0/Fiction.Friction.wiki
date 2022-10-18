@@ -51,6 +51,10 @@ https://www.youtube.com/watch?v=PUNgCmbVv5M
 
 ## https://pokecube.readthedocs.io/en/latest/
 
+#### Discord
+
+## https://discord.gg/medHvkA
+
 # RFTools and More
 
 ![](https://media.forgecdn.net/avatars/22/510/635743559787349935.png)
