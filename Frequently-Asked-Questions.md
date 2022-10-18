@@ -19,6 +19,8 @@ https://www.youtube.com/watch?v=FyrrBUoydXA
 
 # Mystical Agriculture
 
+## https://blakesmods.com/docs/mysticalagriculture
+
 ##### Complete Guide to Mystical Agriculture (Minecraft 1.16 Mod Guide) (Still relevant for 1.19.2)
 https://youtu.be/80PiPBaPKlY
 
