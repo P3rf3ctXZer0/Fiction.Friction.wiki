@@ -1,3 +1,13 @@
+# Applied Energetics
+
+
+#### Videos
+
+##### Applied Energistics 2 1.19 Update - Getting Certus Quartz - AE2 Basics - https://www.youtube.com/watch?v=C8mDcyCBYqE
+##### Applied Energistics 2 (1.18) Autocrafting - Basic Setup (Tutorial) - https://www.youtube.com/watch?v=FyrrBUoydXA
+
+![](https://i.imgur.com/rPo10J6.png)
+
 # Minecolonies
 
 #### Everything you could ever ask about Minecolonies is here.
