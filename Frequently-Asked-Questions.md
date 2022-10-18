@@ -1,12 +1,15 @@
 # Minecolonies
 
-#### Everything you could ever ask about Minecolonies is here. https://wiki.minecolonies.ldtteam.com/
+#### Everything you could ever ask about Minecolonies is here.
+## https://wiki.minecolonies.ldtteam.com/
 
 ![](https://minecolonies.com/img/minecolonies_logo_medium.png)
 
 # Pokécube
 
-#### Everything you could ever ask about Pokécube is here. https://pokecube.readthedocs.io/en/latest/
+#### Everything you could ever ask about Pokécube is here. 
+
+## https://pokecube.readthedocs.io/en/latest/
 
 ![](https://pokecube.readthedocs.io/en/latest/_images/pokecube-banner.png)
 
