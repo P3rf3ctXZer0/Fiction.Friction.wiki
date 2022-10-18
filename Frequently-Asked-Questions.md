@@ -18,7 +18,7 @@ https://www.youtube.com/watch?v=FyrrBUoydXA
 ![](https://minecolonies.com/img/minecolonies_logo_medium.png)
 
 # Planttech 2
-##### Minecraft 1.14.4 mods guide Planttech 2 Basics
+##### Minecraft 1.14.4 mods guide Planttech 2 Basics (Still valid in 1.19.2)
 https://www.youtube.com/watch?v=PUNgCmbVv5M
 
 ![](https://i.imgur.com/3VmHwQI.png)
