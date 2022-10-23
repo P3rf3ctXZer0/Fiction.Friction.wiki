@@ -1,10 +1,48 @@
-Dirty v18
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
 
-![v18](https://i.imgur.com/EDepfHi.png)
+# 1.19.2 [19.0.0 Codenamed Leaky Piping]
 
-- Apotheosis-1.19.2-6.0.0.jar.disabled
+## Legend
+
+* [C] means client
+- [S] means server
+* [U] means universal aka client and server
+- [W] means world save file
+
+### These new annotations mark where the changes are so I can fully grasp all possible changes for future content. This helps me debug issues.
+
+##Performance Status
+
+- Forge Version: 43.1.47 - https://maven.minecraftforge.net/net/minecraftforge/forge/1.19.2-43.1.47/forge-1.19.2-43.1.47-changelog.txt
+* Mod Count Ingame [343]
+- FPS average [60] to [Unlimited]
+* Java Args [``-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true``] and Java Version [17x64] JDK or JRE https://adoptium.net/temurin/releases
+
+## Mods-Added
+
+##### [C]
 
 
+
+##### [U]
+
+## Mods-Removed
+
+## Content-Updated
+
+### Configs
+
+### Mods
+
+##### [U]
+
+## Notes
+
+- Found more leaky pipes.
+- Minecraft is kinda chill with me.
+- Pokécube has decided to to be nightmarish.
+
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
 {}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
 
 # 1.19.2 [17.1.0 Magic Man]
