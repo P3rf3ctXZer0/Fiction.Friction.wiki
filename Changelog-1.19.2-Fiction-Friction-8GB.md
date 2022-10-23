@@ -20,21 +20,45 @@
 
 ## Mods-Added
 
-##### [C]
-
-
-
 ##### [U]
+
+- appliedcooking-2.0.1 (Curse randomly decided lets just remove this because we can.)
+- CraftTweaker-forge-1.19.2-10.0.13
+- diagonalization-1.2.0-1.19.2
+- embellishedenchanting-v1.3.4-1.19.2
+- experienceobelisk-v1.3.6-1.19.2
+- foregoing_tweaker-1.19.2-1.1.5
+- IC2Classic-1.19.2-2.0.0 (One of the big tech mods.)
+- industrial-foregoing-1.19.2-3.3.2.0-1 (One the big automation mods.)
+- MagnumTorch-v4.2.0-1.19.2-Forge (Curse randomly decided lets just remove this because we can.)
+- shieldexp-1.19.2-1.0.0
+- titanium-1.19.2-3.7.0-23 (A library mod.)
 
 ## Mods-Removed
 
-## Content-Updated
+- AgeOfWeapons-Reforged-1.19.2-(v.0.7.2) (Does not really add anything to the pack but bloat.)
+- FluxNetworks-1.19.2-7.1.1.10 (Seems to break server connection.)
 
-### Configs
+## Content-Updated
 
 ### Mods
 
 ##### [U]
+
+- architectury-6.3.49-forge
+- EnchantingInfuser-v4.2.2-1.19.2-Forge
+- furnish-1.19-0.6.3_halloween
+- Gobber2-Forge-1.19.2-2.7.26
+- Gobber_Delight_1.1.1_Forge_1.19.2
+- Mekanism-1.19.2-10.3.5.473
+- MekanismAdditions-1.19.2-10.3.5.473
+- MekanismGenerators-1.19.2-10.3.5.473
+- MekanismTools-1.19.2-10.3.5.473
+- minecolonies-1.19.2-1.0.1074-ALPHA
+- miningmaster-1.19.2-4.0.0
+- moonlight-1.19.2-2.1.3-forge
+- PuzzlesLib-v4.3.12-1.19.2-Forge
+- the_bumblezone_forge-6.3.2+1.19.2
 
 ## Notes
 
