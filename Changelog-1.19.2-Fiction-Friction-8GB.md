@@ -31,7 +31,6 @@
 - IC2Classic-1.19.2-2.0.0 (One of the big tech mods.)
 - industrial-foregoing-1.19.2-3.3.2.0-1 (One the big automation mods.)
 - MagnumTorch-v4.2.0-1.19.2-Forge (Curse randomly decided lets just remove this because we can.)
-- shieldexp-1.19.2-1.0.0
 - titanium-1.19.2-3.7.0-23 (A library mod.)
 
 ## Mods-Removed
