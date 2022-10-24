@@ -10,4 +10,6 @@
 
 - Evilcraft + Addons (Though Kroeser is a great a coder this mod always has a conflict with something in larger packs. Its too much of a headache therefore I am black listing it.)
 
+- Flux Networks + Addons (This mod never seems to be stable. I am honestly just tired of having it in my packs.)
+
 - Thaumcraft + Addons and plugins (Yeah never.)
