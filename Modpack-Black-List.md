@@ -6,6 +6,8 @@
 
 ## Mods
 
+- Apotheosis (I wanted to this mod but when I confronted the dev with reasons why fallback logic would be a good idea he scoffed and moved on. I have ran into multiple issues with people adding mods with mc creator having null things instead of Apotheosis just ignoring and moving on much like the dev it forces the game to time out.) https://i.imgur.com/CVbjnBr.png and https://i.imgur.com/n3ZfV6e.png
+
 - Create + Addons and plugins (I have only seen this mod cause conflict in larger packs and honestly I don't see the appeal. If you like it great but you will never see it in my packs.)
 
 - Evilcraft + Addons (Though Kroeser is a great a coder this mod always has a conflict with something in larger packs. Its too much of a headache therefore I am black listing it.)
