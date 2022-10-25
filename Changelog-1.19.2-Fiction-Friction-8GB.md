@@ -14,7 +14,7 @@
 ##Performance Status
 
 - Forge Version: 43.1.47 - https://maven.minecraftforge.net/net/minecraftforge/forge/1.19.2-43.1.47/forge-1.19.2-43.1.47-changelog.txt
-* Mod Count Ingame [347]
+* Mod Count Ingame [344]
 - FPS average [60] to [Unlimited]
 * Java Args [``-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true``] and Java Version [17x64] JDK or JRE https://adoptium.net/temurin/releases
 
@@ -26,7 +26,6 @@
 - itemcollectors-1.1.5b-forge-mc1.19
 - Lexicon-1.19.2-(v.1.3.0)
 - NaturesAura-37.4
-- Professions-1.19.2-FORGE-1.0.2-all
 - simplyswords-forge-1.32-1.19.x
 
 ## Mods-Removed
@@ -38,6 +37,20 @@
 
 ## Content-Updated
 
+### Configs
+
+##### -BiomesOPlenty
+
+- Reset Configs.
+
+##### -OhTheBiomesYoullGo-
+
+- Reset Configs.
+
+##### -Smooth Boot Reloaded-
+
+- Reset Configs.
+
 ### Mods
 
 ##### [C]
@@ -48,14 +61,17 @@
 
 - alltheores-2.0.2-1.19.2-43.1.3
 - Apotheosis-1.19.2-6.0.1
+- BiomesOPlenty-1.19.2-17.1.1.163
 - DungeonsArise-1.19.2-2.1.52-beta
 - extragolems-19.2.4
 - fantasyfurniture-1.19.2-6.6.0
 - industrial-foregoing-1.19.2-3.3.2.0-2
 - JadeAddons-1.19.2-forge-3.0.1
+- jei-1.19.2-forge-11.4.0.274
 - modonomicon-1.19.2-1.5.0
 - nomowanderer-1.19.2_1.3.3
-- Philips ruins1.19.2-1.2
+- Philips ruins1.19.2-1.3
+- smoothboot(reloaded)-mc1.19.2-0.0.1
 - SpikySpikes-v4.0.4-1.19.2-Forge
 - the_bumblezone_forge-6.3.3+1.19.2
 
