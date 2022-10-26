@@ -1,5 +1,80 @@
-Dirty Fix 1 - removed Apotheosis
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
 
+# 1.19.2 [20.3.0 Updates and Fixes]
+
+## Legend
+
+* [C] means client
+- [S] means server
+* [U] means universal aka client and server
+- [W] means world save file
+
+### These new annotations mark where the changes are so I can fully grasp all possible changes for future content. This helps me debug issues.
+
+##Performance Status
+
+- Forge Version: 43.1.47 - https://maven.minecraftforge.net/net/minecraftforge/forge/1.19.2-43.1.47/forge-1.19.2-43.1.47-changelog.txt
+* Mod Count Ingame [343]
+- FPS average [60] to [Unlimited]
+* Java Args [``-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true``] and Java Version [17x64] JDK or JRE https://adoptium.net/temurin/releases
+
+## Mods-Added
+
+##### [U]
+
+- CookingwithMindthemoodsV6.1
+- CraftTweaker-forge-1.19.2-10.0.14 (I am going to try and learn Zenscript.
+- iammusicplayer-forge-mc1.19.2-3.18 (Add your own music to your base and share your tunes with other.)
+- otyacraftengine-forge-mc1.19.2-3.0 (Library mod for iammusicplayer)
+
+##### [Standby]
+
+- SuperiorSmithingV2.jar.disabled (This currently has a memory leak.)
+
+## Mods-Removed
+
+- Apotheosis-1.19.2-6.0.1 (https://github.com/P3rf3ctXZer0/Fiction.Friction/issues/16)
+- polymorph-forge-0.45.0+1.19.2 (https://github.com/P3rf3ctXZer0/Fiction.Friction/issues/17)
+
+## Content-Updated
+
+### Configs
+
+##### -AdaptivePerfomanceTweaks Spawn Module-
+
+- Increased overall spawn limit and lowered the distance from 32 away to 16 to fix issues with Nether.
+
+##### -OhTheBiomsYoullGo-
+
+- Reset configs and rebuilt library to fix nether rtp crash.
+
+### Mods
+
+##### [C]
+
+- Controlling-forge-1.19.2-10.0+7
+
+##### [U]
+
+- born_in_chaos_1.19_0.6
+- BotanyPots-Forge-1.19.2-9.0.10
+- Delightful-1.19-3.1.2
+- geckolib-forge-1.19-3.1.30
+- minecolonies-1.19.2-1.0.1079-ALPHA
+- pluto-mc1.19.2-0.0.5
+- PrettyPipes-1.13.6
+- SpikySpikes-v4.0.5-1.19.2-Forge
+- supplementaries-1.19.2-2.2.11 (It says it may fix chunk based crashes when generating vines. Lets hope sometimes traveling Nether with RTP causes a crashes.)
+- tombstone-8.1.10-1.19.2
+
+## Notes
+
+- Apotheosis is banned until further notice. (https://github.com/P3rf3ctXZer0/Fiction.Friction/issues/16) (https://github.com/P3rf3ctXZer0/Fiction.Friction/wiki/Modpack-Black-List)
+- I am going to try and learn Zenscript. Lord help me ...
+- Pokécube is still broken.
+- Polymorph is currently the new thing breaking the server. Dev IllusiveC4 is already aware I also informed all other mod devs that might be involved as I believe it is a four way issue.
+
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
 {}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
 
 # 1.19.2 [20.0.0 Codenamed New Dawn]
