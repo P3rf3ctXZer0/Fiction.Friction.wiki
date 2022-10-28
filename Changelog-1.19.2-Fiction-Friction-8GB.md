@@ -1,5 +1,449 @@
 {}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
 
+# 1.19.2 [22.0.0 ``Rise``]
+
+## Legend
+
+* [C] means client
+- [S] means server
+* [U] means universal aka client and server
+- [W] means world save file
+
+### These new annotations mark where the changes are so I can fully grasp all possible changes for future content. This helps me debug issues.
+
+##Performance Status
+
+- Forge Version: 43.1.47 - https://maven.minecraftforge.net/net/minecraftforge/forge/1.19.2-43.1.47/forge-1.19.2-43.1.47-changelog.txt
+* Mod Count Ingame [318]
+- FPS average [60] to [Unlimited]
+* Java Args [``-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true``] and Java Version [17x64] JDK or JRE https://adoptium.net/temurin/releases
+
+## Mods-Added
+
+##### [U]
+
+- enderchests-1.19-1.10.0
+- endertanks-1.19-1.12.0
+- HammerLib-1.19.2-19.2.35 (Library mod for solar.)
+- shetiphiancore-1.19-3.11.1
+- SolarFluxReborn-1.19.2-19.2.4
+- XyCraft Core-0.5.17
+- XyCraft Override-0.5.17
+- XyCraft World-0.5.17
+
+## Content Updated
+
+#### Mods
+
+- glowingores-1.19.2-1.7
+- silent-gear-1.19.2-3.0.5
+
+## Notes
+
+- Time to continue forward.
+
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+
+# 1.19.2 [21.4.0 ``Annoyed Update``]
+
+## Legend
+
+* [C] means client
+- [S] means server
+* [U] means universal aka client and server
+- [W] means world save file
+
+### These new annotations mark where the changes are so I can fully grasp all possible changes for future content. This helps me debug issues.
+
+##Performance Status
+
+- Forge Version: 43.1.47 - https://maven.minecraftforge.net/net/minecraftforge/forge/1.19.2-43.1.47/forge-1.19.2-43.1.47-changelog.txt
+* Mod Count Ingame [318]
+- FPS average [60] to [Unlimited]
+* Java Args [``-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true``] and Java Version [17x64] JDK or JRE https://adoptium.net/temurin/releases
+
+## Mods-Added
+
+##### [U]
+
+- limitedchunks-1.19.2-2.4
+- smoothchunk-1.19.1-2.0
+- theoneprobe-1.19-6.2.2
+
+## Mods-Removed
+
+##### [U]
+
+- Jade-1.19.1-forge-8.3.1                   
+- JadeAddons-1.19.2-forge-3.0.1
+- pluto-mc1.19.2-0.0.6
+- randomtp-7.1.0+1.19-forge
+
+## Content Updated
+
+#### Mods
+
+- EarthMobs-1.19.2-3.2.1 (This one works anything above errors out.)
+
+## Notes
+
+- So much effort ...
+- This is so painful.
+- This should fix server crash.
+
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+
+# 1.19.2 [21.3.0 ``We All Float Down Here``]
+
+## Legend
+
+* [C] means client
+- [S] means server
+* [U] means universal aka client and server
+- [W] means world save file
+
+### These new annotations mark where the changes are so I can fully grasp all possible changes for future content. This helps me debug issues.
+
+##Performance Status
+
+- Forge Version: 43.1.47 - https://maven.minecraftforge.net/net/minecraftforge/forge/1.19.2-43.1.47/forge-1.19.2-43.1.47-changelog.txt
+* Mod Count Ingame [319]
+- FPS average [60] to [Unlimited]
+* Java Args [``-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true``] and Java Version [17x64] JDK or JRE https://adoptium.net/temurin/releases
+
+## Mods-Removed
+
+##### [C]
+
+- FpsReducer2-forge-1.19.2-2.1
+
+##### [U]
+
+- platforms-1.19-1.10.0
+- shetiphiancore-1.19-3.11.0
+- terraqueous-1.19-1.10.0
+
+## Content Updated
+
+#### Mods
+
+- EarthMobs-1.19.2-3.3.2
+- modonomicon-1.19.2-1.5.1
+
+## Notes
+
+- So much effort ...
+- This should fix server crash.
+
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+
+# 1.19.2 [21.2.0 ``We All Float Down Here``]
+
+## Legend
+
+* [C] means client
+- [S] means server
+* [U] means universal aka client and server
+- [W] means world save file
+
+### These new annotations mark where the changes are so I can fully grasp all possible changes for future content. This helps me debug issues.
+
+##Performance Status
+
+- Forge Version: 43.1.47 - https://maven.minecraftforge.net/net/minecraftforge/forge/1.19.2-43.1.47/forge-1.19.2-43.1.47-changelog.txt
+* Mod Count Ingame [321]
+- FPS average [60] to [Unlimited]
+* Java Args [``-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true``] and Java Version [17x64] JDK or JRE https://adoptium.net/temurin/releases
+
+## Mods-Removed
+
+##### [U]
+
+- shetiphiancore-1.19-3.11.0
+- terraqueous-1.19-1.10.0
+
+## Content Updated
+
+#### Mods
+
+- EarthMobs-1.19.2-3.2.1
+- modonomicon-1.19.2-1.5.1
+
+## Notes
+
+- So much effort ...
+- This should fix server crash.
+
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+
+# 1.19.2 [21.1.0 ``We are cursed men; Mrs Turner.``]
+
+## Legend
+
+* [C] means client
+- [S] means server
+* [U] means universal aka client and server
+- [W] means world save file
+
+### These new annotations mark where the changes are so I can fully grasp all possible changes for future content. This helps me debug issues.
+
+##Performance Status
+
+- Forge Version: 43.1.47 - https://maven.minecraftforge.net/net/minecraftforge/forge/1.19.2-43.1.47/forge-1.19.2-43.1.47-changelog.txt
+* Mod Count Ingame [323]
+- FPS average [60] to [Unlimited]
+* Java Args [``-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true``] and Java Version [17x64] JDK or JRE https://adoptium.net/temurin/releases
+
+## Mods-Removed
+
+##### [U]
+
+- hexerei-0.2.5
+
+## Content-Updated
+
+### Configs
+
+##### -Modpack General-
+
+- Oh God. So much I have honestly forgotten.
+
+### Mods
+
+##### [U]
+
+- ars_elemental-1.19.2-0.5.5.6
+- ars_nouveau-1.19.2-3.4.5
+- EarthMobs-1.19.2-3.3.0
+- modonomicon-1.19.2-1.6.0
+- nfm-2022.10.27-1.19
+- occultism-1.19.2-1.47.0
+
+## Notes
+
+- I reset all configs because somewhere something was broken. It was suggested by Adubbz; not directly to me perse but rather it was in a similar world generation suggestion.
+- So much effort ...
+- This should fix server crash.
+
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+
+# 1.19.2 [21.0.0 Lets Go]
+
+## Legend
+
+* [C] means client
+- [S] means server
+* [U] means universal aka client and server
+- [W] means world save file
+
+### These new annotations mark where the changes are so I can fully grasp all possible changes for future content. This helps me debug issues.
+
+##Performance Status
+
+- Forge Version: 43.1.47 - https://maven.minecraftforge.net/net/minecraftforge/forge/1.19.2-43.1.47/forge-1.19.2-43.1.47-changelog.txt
+* Mod Count Ingame [324]
+- FPS average [60] to [Unlimited]
+* Java Args [``-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true``] and Java Version [17x64] JDK or JRE https://adoptium.net/temurin/releases
+
+## Mods-Removed
+
+##### [U]
+
+- CookingwithMindthemoodsV6.1
+- dimdungeons-166-forge-1.19.0
+- goblintraders-1.8.0-1.19.2
+
+## Content-Updated
+
+### Configs
+
+##### -Modpack General-
+
+- Oh God. So much I have honestly forgotten.
+
+### Mods
+
+##### [U]
+
+- EarthMobs-1.19.2-3.2.1
+- minecolonies-1.19.2-1.0.1078-ALPHA (This might have been the cause of a huge issue. Anyways chicken coop seems to be the cause of at least part of my giant headache.)
+- modonomicon-1.19.2-1.5.1
+
+## Notes
+
+- I reset all configs because somewhere something was broken. It was suggested by Adubbz; not directly to me perse but rather it was in a similar world generation suggestion.
+- So much effort ...
+- This should fix the Nether.
+
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+
+# 1.19.2 [20.5.0 Nether Fix Attempt 2]
+
+## Legend
+
+* [C] means client
+- [S] means server
+* [U] means universal aka client and server
+- [W] means world save file
+
+### These new annotations mark where the changes are so I can fully grasp all possible changes for future content. This helps me debug issues.
+
+##Performance Status
+
+- Forge Version: 43.1.47 - https://maven.minecraftforge.net/net/minecraftforge/forge/1.19.2-43.1.47/forge-1.19.2-43.1.47-changelog.txt
+* Mod Count Ingame [337]
+- FPS average [60] to [Unlimited]
+* Java Args [``-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true``] and Java Version [17x64] JDK or JRE https://adoptium.net/temurin/releases
+
+## Mods-Added
+
+##### [U]
+
+- babyfat-forge-1.19.2-1.1.0
+- EarthMobs-1.19.2-3.3.0
+
+## Mods-Removed
+
+##### [U]
+
+- awesomedungeonocean-forge-1.19.2-3.0.1
+- awesomedungeonnether-forge-1.19.2-3.0.0
+- Enhanced_Celestials-forge-1.19-2.1.0.1
+- geode-1.1.4-1.19.2.jar
+- GeodeOPlenty-1.0.2.jar
+- GeOre_Nouveau-1.19.2-0.2.0
+- matc-1.3.0
+- NekosEnchantedBooks-1.19-1.8.0
+- netherdepthsupgrade-1.2.1-1.19.2
+- pokecube_compat-1.19.2-1.0.3
+- pokecube-aio-1.19.2-3.18.2
+- pokecube-level-restriction-1.19.2-1.2.0
+- SuperiorSmithingV2
+- supplementaries-1.19.2-2.2.11
+
+## Content-Updated
+
+### Configs
+
+##### -Modpack General-
+
+- Reset everything.
+
+### Mods
+
+##### [U]
+
+- Bookshelf-Forge-1.19.2-16.1.11
+- geckolib-forge-1.19-3.1.31
+- modonomicon-1.19.2-1.5.1
+- pluto-mc1.19.2-0.0.6
+
+## Notes
+
+- I reset all configs because somewhere something was broken. It was suggested by Adubbz; not directly to me perse but rather it was in a similar world generation suggestion.
+- This should fix the Nether.
+
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+
+# 1.19.2 [20.4.0 Nether Fix Attempt]
+
+## Legend
+
+* [C] means client
+- [S] means server
+* [U] means universal aka client and server
+- [W] means world save file
+
+### These new annotations mark where the changes are so I can fully grasp all possible changes for future content. This helps me debug issues.
+
+##Performance Status
+
+- Forge Version: 43.1.47 - https://maven.minecraftforge.net/net/minecraftforge/forge/1.19.2-43.1.47/forge-1.19.2-43.1.47-changelog.txt
+* Mod Count Ingame [345]
+- FPS average [60] to [Unlimited]
+* Java Args [``-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true``] and Java Version [17x64] JDK or JRE https://adoptium.net/temurin/releases
+
+## Mods-Added
+
+## Mods-Removed
+
+- Phenomena-1.11.3-19.jar
+- Philips ruins1.19.2-1.3.jar
+
+## Content-Updated
+
+### Configs
+
+### Mods
+
+##### [U]
+
+- the_bumblezone_forge-6.3.4+1.19.2
+
+## Notes
+
+- Apotheosis is banned until further notice. (https://github.com/P3rf3ctXZer0/Fiction.Friction/issues/16) (https://github.com/P3rf3ctXZer0/Fiction.Friction/wiki/Modpack-Black-List)
+- I am going to try and learn Zenscript. Lord help me ...
+- Nether is currently broken server-side.
+- Pokécube is still broken.
+- Polymorph is currently the new thing breaking the server. Dev IllusiveC4 is already aware I also informed all other mod devs that might be involved as I believe it is a four way issue.
+
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+
+# 1.19.2 [20.4.0 Nether Fix Attempt]
+
+## Legend
+
+* [C] means client
+- [S] means server
+* [U] means universal aka client and server
+- [W] means world save file
+
+### These new annotations mark where the changes are so I can fully grasp all possible changes for future content. This helps me debug issues.
+
+##Performance Status
+
+- Forge Version: 43.1.47 - https://maven.minecraftforge.net/net/minecraftforge/forge/1.19.2-43.1.47/forge-1.19.2-43.1.47-changelog.txt
+* Mod Count Ingame [345]
+- FPS average [60] to [Unlimited]
+* Java Args [``-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true``] and Java Version [17x64] JDK or JRE https://adoptium.net/temurin/releases
+
+## Mods-Added
+
+## Mods-Removed
+
+- Phenomena-1.11.3-19.jar
+- Philips ruins1.19.2-1.3.jar
+
+## Content-Updated
+
+### Configs
+
+### Mods
+
+##### [U]
+
+- the_bumblezone_forge-6.3.4+1.19.2
+
+## Notes
+
+- Apotheosis is banned until further notice. (https://github.com/P3rf3ctXZer0/Fiction.Friction/issues/16) (https://github.com/P3rf3ctXZer0/Fiction.Friction/wiki/Modpack-Black-List)
+- I am going to try and learn Zenscript. Lord help me ...
+- Nether is currently broken server-side.
+- Pokécube is still broken.
+- Polymorph is currently the new thing breaking the server. Dev IllusiveC4 is already aware I also informed all other mod devs that might be involved as I believe it is a four way issue.
+
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
+
 # 1.19.2 [20.3.0 Updates and Fixes]
 
 ## Legend
@@ -75,7 +519,6 @@
 - Polymorph is currently the new thing breaking the server. Dev IllusiveC4 is already aware I also informed all other mod devs that might be involved as I believe it is a four way issue.
 
 {}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
-
 {}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
 
 # 1.19.2 [20.0.0 Codenamed New Dawn]
@@ -228,7 +671,6 @@
 - Pokécube has decided to to be nightmarish.
 
 {}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
-
 {}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}
 
 # 1.19.2 [17.1.0 Magic Man]
