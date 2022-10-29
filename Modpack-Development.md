@@ -1,0 +1,1 @@
+- Just Enough Resources + Addons is client side only but pretends to work on server until crashes.
