@@ -25,6 +25,10 @@ https://www.youtube.com/watch?v=FyrrBUoydXA
 ##### Extreme Reactors 1.18.2 Tutorial: How To build a reactor + some early game examples (Still Valid in 1.19.2)
 https://youtu.be/uStqmxjFWOE
 
+# Kingdom Keys 2
+
+https://www.curseforge.com/minecraft/mc-mods/kingdom-keys-re-coded
+
 # Minecolonies
 
 ![](https://minecolonies.com/img/minecolonies_logo_medium.png)
