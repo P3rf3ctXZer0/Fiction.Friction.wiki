@@ -46,6 +46,8 @@ https://youtu.be/YvF7gPEt7Ts
 
 #### Discord
 
+https://discord.com/api/guilds/700737070762688633/widget.json
+
 ## https://discord.gg/mque6NVP
 
 # RFTools and More
