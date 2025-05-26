@@ -14,9 +14,12 @@ https://www.youtube.com/watch?v=FyrrBUoydXA
 
 ![](https://wiki.cobblemon.com/images/2/2d/Cobblemon_wiki.png)
 
-
 https://wiki.cobblemon.com/index.php/Main_Page
 
+#### Videos
+
+##### 
+A Very Scuffed Pokémon Mega Showdown Guide For Cobblemon! (Mega Evolution, Dynamax, Z-Moves, etc)
 https://youtu.be/FzFsRK9LICw
 
 # Entangled
