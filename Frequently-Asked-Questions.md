@@ -10,6 +10,15 @@ https://www.youtube.com/watch?v=C8mDcyCBYqE
 ##### Applied Energistics 2 (1.18) Autocrafting - Basic Setup (Tutorial) 
 https://www.youtube.com/watch?v=FyrrBUoydXA
 
+# Cobblemon + Mega Showdown
+
+![](https://wiki.cobblemon.com/images/2/2d/Cobblemon_wiki.png)
+
+
+https://wiki.cobblemon.com/index.php/Main_Page
+
+https://youtu.be/FzFsRK9LICw
+
 # Entangled
 
 ![](https://imgur.com/BgyAG6g.png)
