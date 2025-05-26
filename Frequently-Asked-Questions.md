@@ -10,6 +10,14 @@ https://www.youtube.com/watch?v=C8mDcyCBYqE
 ##### Applied Energistics 2 (1.18) Autocrafting - Basic Setup (Tutorial) 
 https://www.youtube.com/watch?v=FyrrBUoydXA
 
+# Entangled
+
+![](https://imgur.com/BgyAG6g.png)
+
+#### Videos
+
+##### Entangled 1.21.1 https://www.curseforge.com/minecraft/mc-mods/entangled
+
 # ExtremeReactors
 
 ![](https://zerono.it/curse/er_header.png)
@@ -36,24 +44,9 @@ https://youtu.be/80PiPBaPKlY
 ##### All The Mods 8 - Mystical Agriculture - Awakening Altar doesn't work?
 https://youtu.be/YvF7gPEt7Ts
 
-# Planttech 2
-
-![](https://i.imgur.com/3VmHwQI.png)
-
-##### Minecraft 1.14.4 mods guide Planttech 2 Basics (Still valid in 1.19.2)
-https://www.youtube.com/watch?v=PUNgCmbVv5M
-
-# Pokécube
-
-![](https://pokecube.readthedocs.io/en/latest/_images/pokecube-banner.png)
-
-#### Everything you could ever ask about Pokécube is here. 
-
-## https://pokecube.readthedocs.io/en/latest/
-
 #### Discord
 
-## https://discord.gg/medHvkA
+## https://discord.gg/mque6NVP
 
 # RFTools and More
 
