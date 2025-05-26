@@ -22,7 +22,7 @@ https://youtu.be/uStqmxjFWOE
 ![](https://minecolonies.com/img/minecolonies_logo_medium.png)
 
 #### Everything you could ever ask about Minecolonies is here.
-## https://wiki.minecolonies.ldtteam.com/
+## https://minecolonies.com/wiki/
 
 # Mystical Agriculture
 
