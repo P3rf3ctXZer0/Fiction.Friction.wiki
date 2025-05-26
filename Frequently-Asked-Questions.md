@@ -46,9 +46,7 @@ https://youtu.be/YvF7gPEt7Ts
 
 #### Discord
 
-https://discord.com/api/guilds/700737070762688633/widget.json
-
-## https://discord.gg/mque6NVP
+<iframe src="https://discord.com/widget?id=700737070762688633&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
 
 # RFTools and More
 
