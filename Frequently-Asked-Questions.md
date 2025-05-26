@@ -43,7 +43,7 @@ https://www.curseforge.com/minecraft/mc-mods/kingdom-keys-re-coded
 
 # Minecolonies
 
-![](https://minecolonies.com/img/minecolonies_logo_medium.png)
+![](https://minecolonies.com/_astro/minecolonies_logo_wiki_medium.BK3gqm9s_ZT4tb.webp)
 
 #### Everything you could ever ask about Minecolonies is here.
 ## https://minecolonies.com/wiki/
