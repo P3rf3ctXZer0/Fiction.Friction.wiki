@@ -66,6 +66,10 @@ https://youtu.be/YvF7gPEt7Ts
 
 ##### https://discord.gg/mque6NVP
 
+![](https://i.imgur.com/6A7FLwM.png)
+
+##### https://discord.gg/Axe4aZCT6u
+
 # RFTools and More
 
 ![](https://media.forgecdn.net/avatars/22/510/635743559787349935.png)
